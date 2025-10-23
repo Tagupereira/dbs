@@ -1,0 +1,35 @@
+[
+  {
+    "category": "Salgados",
+    "items": [
+      { "id": 1, "name": "Coxinha de frango", "price": 15.00, "image": "https://sabores-new.s3.amazonaws.com/public/2025/01/COXINHA-1024x683.jpg", "description": "Massa crocante e quentinha com recheio cremoso de frango desfiado e temperado, um clássico brasileiro que agrada a todos. (*contem 25 unidades)" },
+      { "id": 2, "name": "Coxinha de carne", "price": 15.00, "image": "https://amogastronomiabrasileira.com.br/wp-content/uploads/2024/05/Coxinha-de-Mandioca-com-Carne-Moida.jpg", "description": "Massa crocante e saborosa recheada com um delicioso refogado de carne moída. (*contem 25 unidades)" },
+      { "id": 3, "name": "Bolinho de calabresa", "price": 15.00, "image": "https://softpig.com.br/wp-content/uploads/2022/02/Bolinho-de-linguica.jpg", "description": "Massa crocante e saborosa recheada com uma deliciosa calabresa moída. (*contem 25 unidades)" },
+      { "id": 4, "name": "Bolinha de queijo", "price": 15.00, "image": "https://receitasdepesos.com.br/wp-content/uploads/2025/03/bolinha-de-queijo1-e1746090091867.jpg", "description": "Massa macia e crocante, recheada com queijo mussarela que derrete na boca. (*contem 25 unidades)" },
+      { "id": 5, "name": "Risole presunto e queijo", "price": 15.00, "image": "https://i.ytimg.com/vi/WDdJoaWXzmM/maxresdefault.jpg", "description": "Salgadinho frito em formato de meia-lua, com massa leve e macia e casquinha crocante. (*contem 25 unidades)" },
+      { "id": 6, "name": "Quibe frito", "price": 15.00, "image": "https://anamariareceitas.com.br/wp-content/uploads/2022/10/Quibe-Frito.jpg", "description": "Delicioso bolinho de trigo e carne moída, temperado com hortelã e especiarias, frito até ficar crocante. *(contem 25 unidades)" },
+      { "id": 7, "name": "Salgados Mistos", "price": 15.00, "image": "https://401633246d.cbaul-cdnwnd.com/c928fb7b16325d391dd896e6339a96c5/200000000-ca896ca899/salgados%20sortidos.jpeg?ph=401633246d", "description": "Deliciosos salgados mistos, inclui sabores aleatorios de todos os sabores disponives. *(contem 25 unidades)" }
+    ]
+   },
+   {
+    "category": "Doces Clássicos",
+    "items": [
+      { "id": 8, "name": "Brigadeiro Gourmet", "price": 4.50, "image": "https://i.imgur.com/8f2K1aW.jpeg", "description": "O clássico brigadeiro com um toque especial de chocolate belga." },
+      { "id": 9, "name": "Pudim de Leite", "price": 7.50, "image": "https://i.imgur.com/k2j4Y8L.jpeg", "description": "Pudim de leite condensado cremoso com calda de caramelo." },
+      { "id": 10, "name": "Palha Italiana", "price": 5.00, "image": "https://i.imgur.com/xO8vG4w.jpeg", "description": "Doce cremoso de brigadeiro com biscoito maisena triturado." }
+    ]
+  },
+  {
+    "category": "Sobremesas",
+    "items": [
+       { "id": 11, "name": "Mousse de Maracujá", "price": 6.50, "image": "https://i.imgur.com/G3t1wT8.jpeg", "description": "Mousse aerado de maracujá com uma calda da própria fruta." },
+       { "id": 12, "name": "Brownie com Sorvete", "price": 15.00, "image": "https://i.imgur.com/tY7rF5U.jpeg", "description": "Brownie de chocolate meio amargo servido quente com uma bola de sorvete de creme." }
+    ]
+  },
+  {
+    "category": "Tortas",
+    "items": [
+       { "id": 13, "name": "torta", "price": 9.00, "image": "https://i.imgur.com/D4s3G1t.jpeg", "description": "Fatia de torta com recheio de limão e cobertura de merengue." }
+    ]
+  }
+]
